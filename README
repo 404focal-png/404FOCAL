@@ -1,0 +1,39 @@
+# 404Focal
+
+Get a finished film look the moment you press the shutter. 404Focal gives you colour, grain and mood straight from the camera, with no editing afterwards.
+
+## Film styles
+- Ready-made film and cinematic styles, sorted into folders
+- Adjust the strength of every style
+- Build your own recipes with tone, colour, grain and white balance, then save and reuse them
+- See an approximate result live in the viewfinder, if you like
+- Keep your favourites close
+
+## Your LUTs and presets
+- Import your own `.cube` LUT files
+- Import Lightroom presets (`.xmp`). The app turns them into LUTs and carries over exposure, contrast, curves, colour and toning. Sharpening, grain and vignette from the preset are not carried over.
+
+## Instagram frame
+- Post 4:5 or story 9:16 frames, without cropping your photo
+- White, black or blurred background, with a choice of width
+- Add camera, lens, exposure or your own text to the frame
+- The unframed original is saved separately
+
+## Shooting
+- Fast shutter: shoot again while the last photo is still processing
+- JPEG, RAW (DNG) or both together, with optional high resolution
+- Exposure slider, lens switching, flash and volume button as shutter
+- Grid, level and focus reticle
+- Date stamp like an old film camera
+
+## Built-in gallery
+- Photos by day, with a full-screen viewer
+- Photo info, share, copy, add a style and delete
+
+## Download
+Get the latest APK from the [Releases page](https://github.com/404focal-png/404FOCAL/releases).
+
+## Installation
+1. Download `app-release.apk` from the latest release.
+2. On your Android phone, allow installation from unknown sources if asked.
+3. Open the file and install.
